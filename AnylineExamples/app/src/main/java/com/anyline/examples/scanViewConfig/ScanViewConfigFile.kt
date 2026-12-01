@@ -171,7 +171,7 @@ data class ScanViewConfigFile(
     fun shouldUseOverlayActivity(): Boolean {
         return scanViewConfig?.viewPluginConfig?.let { viewPluginConfig ->
             viewPluginConfig.pluginConfig?.barcodeConfig != null &&
-                    (scanViewConfig?.scanViewConfigDescription?.contains("overlay") ?: false)
+                    (scanViewConfig.scanViewConfigDescription?.contains("overlay") ?: false)
         } ?: run {false }
     }
 

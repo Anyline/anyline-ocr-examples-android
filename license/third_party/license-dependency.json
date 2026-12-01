@@ -11,9 +11,9 @@
             "name": "The Apache License, Version 2.0",
             "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
             "dependencies": [
-                "kotlin-stdlib-jdk8-1.8.22.jar",
-                "kotlin-stdlib-1.9.21.jar",
-                "kotlin-stdlib-jdk7-1.8.22.jar"
+                "kotlin-stdlib-jdk8-1.8.21.jar",
+                "kotlin-stdlib-jdk7-1.8.21.jar",
+                "kotlin-stdlib-2.0.21.jar"
             ]
         },
         {
@@ -29,6 +29,7 @@
                 "transition-1.2.0.aar",
                 "appcompat-resources-1.5.0.aar",
                 "okio-jvm-3.7.0.jar",
+                "viewbinding-8.13.2.aar",
                 "core-1.10.1.aar",
                 "customview-1.1.0.aar",
                 "core-runtime-2.2.0.aar",
@@ -39,7 +40,6 @@
                 "print-1.0.0.aar",
                 "cardview-1.0.0.aar",
                 "emoji2-1.2.0.aar",
-                "viewbinding-8.6.0.aar",
                 "lifecycle-viewmodel-2.6.1.aar",
                 "lifecycle-common-2.6.1.jar",
                 "core-ktx-1.10.1.aar",
@@ -49,8 +49,8 @@
                 "annotation-jvm-1.6.0.jar",
                 "viewpager2-1.0.0.aar",
                 "tracing-1.2.0.aar",
-                "constraintlayout-2.0.1.aar",
                 "camera-lifecycle-1.4.2.aar",
+                "constraintlayout-2.0.1.aar",
                 "vectordrawable-animated-1.1.0.aar",
                 "resourceinspection-annotation-1.0.1.jar",
                 "recyclerview-1.1.0.aar",
@@ -89,22 +89,10 @@
             "name": "The Apache Software License, Version 2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
             "dependencies": [
-                "ktor-utils-jvm-2.3.2.jar",
-                "kotlinx-coroutines-android-1.7.3.jar",
-                "ktor-client-core-jvm-2.3.2.jar",
-                "kotlinx-coroutines-jdk8-1.7.3.jar",
-                "ktor-io-jvm-2.3.2.jar",
-                "kotlinx-coroutines-slf4j-1.7.3.jar",
-                "ktor-client-auth-jvm-2.3.2.jar",
                 "annotations-23.0.0.jar",
-                "ktor-client-android-jvm-2.3.2.jar",
                 "moshi-1.15.2.jar",
-                "ktor-http-jvm-2.3.2.jar",
-                "ktor-events-jvm-2.3.2.jar",
-                "ktor-websocket-serialization-jvm-2.3.2.jar",
-                "kotlinx-coroutines-core-jvm-1.7.3.jar",
-                "ktor-websockets-jvm-2.3.2.jar",
-                "ktor-serialization-jvm-2.3.2.jar"
+                "kotlinx-coroutines-core-jvm-1.9.0.jar",
+                "kotlinx-coroutines-android-1.9.0.jar"
             ]
         },
         {
@@ -113,13 +101,6 @@
             "dependencies": [
                 "auto-value-annotations-1.6.3.jar",
                 "error_prone_annotations-2.15.0.jar"
-            ]
-        },
-        {
-            "name": "MIT License",
-            "url": "http://www.opensource.org/licenses/mit-license.php",
-            "dependencies": [
-                "slf4j-api-1.7.36.jar"
             ]
         }
     ]

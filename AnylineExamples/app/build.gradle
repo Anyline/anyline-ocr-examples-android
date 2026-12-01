@@ -4,20 +4,20 @@ plugins {
 }
 
 ext {
-    anylinesdk_version = "56.7.0"
+    anylinesdk_version = "57.0.0"
 
-    anyline_examples_version_code = 16
-    anyline_examples_version_name = "56.7.0"
+    anyline_examples_version_code = 17
+    anyline_examples_version_name = "57.0.0"
 }
 
 android {
     namespace "com.anyline.examples"
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId "io.anyline.examples"
         minSdk 21
-        targetSdk 35
+        targetSdk 36
         versionCode anyline_examples_version_code
         versionName anyline_examples_version_name
 
@@ -60,9 +60,6 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
-    kotlinOptions {
-        jvmTarget = '17'
-    }
 
     sourceSets {
         androidTest {
@@ -93,4 +90,10 @@ dependencies {
     testImplementation 'junit:junit:4.13.2'
     androidTestImplementation 'androidx.test.ext:junit:1.1.3'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
 }

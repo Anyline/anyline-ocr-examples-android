@@ -207,7 +207,7 @@ open class WebContentFragment : Fragment(), WebContentFragmentAction {
             false -> switchErrorState(false)
             true -> {
                 if (WebViewFeature.isFeatureSupported(WEB_RESOURCE_ERROR_GET_DESCRIPTION)) {
-                    switchErrorState(true, error?.description.toString())
+                    switchErrorState(true, error.description.toString())
                 } else {
                     switchErrorState(true)
                 }
