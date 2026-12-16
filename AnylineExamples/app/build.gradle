@@ -4,10 +4,10 @@ plugins {
 }
 
 ext {
-    anylinesdk_version = "57.0.1"
+    anylinesdk_version = "57.1.0"
 
-    anyline_examples_version_code = 18
-    anyline_examples_version_name = "57.0.1"
+    anyline_examples_version_code = 19
+    anyline_examples_version_name = "57.1.0"
 }
 
 android {
