@@ -43,7 +43,9 @@ data class ScanViewConfigFile(
         ID("ID", listOf(
             ScanPluginCategory.IdentityDocuments
         )),
-        JapaneseLandingPermission("Japanese Landing Permission", listOf()),
+        JapaneseLandingPermission("Japanese Landing Permission", listOf(
+            ScanPluginCategory.IdentityDocuments
+        )),
         MRZ("MRZ", listOf(
             ScanPluginCategory.IdentityDocuments
         )),
